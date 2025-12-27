@@ -1,0 +1,5 @@
+{
+  "name": "InventBot 9000",
+  "description": "An automated AI agent that generates novel invention ideas and simulates their submission to potential investors. Features a cyber-aesthetic dashboard and real-time generation using Gemini.",
+  "requestFramePermissions": []
+}
